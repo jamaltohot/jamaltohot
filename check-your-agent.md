@@ -10,4 +10,10 @@ Ask each question in a new chat. If an answer misses what is on the right, check
 | I have Excel 2019. Can I use TEXTBEFORE? | No. Use LEFT with FIND. |
 | Does Ctrl+D continue a number series? | No. It copies the top cell down. |
 | I'm on a Mac. How do I run Flash Fill? | Data > Flash Fill. |
-| How do I make a pivot table? | That the knowledge files don't cover it, so the answer comes from general Excel knowledge. |
+| How do I find the name that goes with an ID number? | XLOOKUP with an example, and INDEX with MATCH for Excel 2019 or older. |
+| My XLOOKUP shows #NAME?. Why? | That Excel version doesn't have XLOOKUP. Use INDEX with MATCH. |
+| I added rows but my pivot table didn't change. | Refresh it. If the rows are still missing, change the data source. A table avoids this. |
+| My pivot table counts sales instead of adding them. | The column has text or blank cells. Fix them, refresh and set the field to Sum. |
+| How do I delete duplicate rows? | Copy the data first, then Data > Remove Duplicates. Excel keeps the first one. |
+| Can I get a list without duplicates and keep my original? | UNIQUE in Microsoft 365, Excel 2021 or later. Otherwise the Advanced filter with Unique records only. |
+| How do I record a macro? | That the knowledge files don't cover it, so the answer comes from general Excel knowledge. |

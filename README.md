@@ -12,6 +12,9 @@ Excel tips and how-tos that my AI agent uses to answer Excel questions.
 
 ### Excel
 - [Flash Fill vs Auto Fill](knowledge/excel/flash-fill-vs-auto-fill.md): which to use, steps, shortcuts, example formulas and troubleshooting.
+- [XLOOKUP](knowledge/excel/xlookup.md): look up a value, with formulas for older Excel too.
+- [Pivot tables](knowledge/excel/pivot-tables.md): set up the data, make one, change the calculation and refresh.
+- [Removing duplicates](knowledge/excel/remove-duplicates.md): highlight, delete or list each value once.
 
 ## Adding a tip
 
