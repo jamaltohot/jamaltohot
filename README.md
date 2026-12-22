@@ -1,12 +1,16 @@
 # Excel AI Agent: Knowledge Base
 
 Excel tips and how-tos that my AI agent uses to answer Excel questions.
-Point your agent's knowledge or instructions at the `knowledge/` folder.
+
+## Set up your agent
+
+1. Copy the text in [instructions.md](instructions.md) into your agent's instructions.
+2. Give the agent the files in the `knowledge/` folder to read.
 
 ## Contents
 
 ### Excel
-- [Flash Fill vs Auto Fill](knowledge/excel/flash-fill-vs-auto-fill.md): when to use each, steps, shortcuts (fill handle, Ctrl+E) and a side-by-side table.
+- [Flash Fill vs Auto Fill](knowledge/excel/flash-fill-vs-auto-fill.md): which to use, steps, shortcuts, example formulas and troubleshooting.
 
 ## Adding a tip
 
