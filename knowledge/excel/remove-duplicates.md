@@ -18,6 +18,8 @@ The steps and shortcuts are for Excel on Windows. Differences are under [Mac and
 1. Select the cells.
 2. Go to **Home > Conditional Formatting > Highlight Cells Rules > Duplicate Values** and click **OK**.
 
+This colors values that repeat in the cells you selected, not whole matching rows.
+
 ## Remove Duplicates
 
 1. **Copy the data to another sheet first.** This deletes rows for good.
@@ -25,7 +27,7 @@ The steps and shortcuts are for Excel on Windows. Differences are under [Mac and
 3. Go to **Data > Remove Duplicates**.
 4. Tick the columns that decide what counts as a repeat, then click **OK**.
 
-Excel keeps the first one and deletes the later rows. If you made a mistake, press **Ctrl+Z** right away.
+Excel keeps the first one and deletes the later rows. It ignores capital letters, so ann and Ann count as a repeat. If you made a mistake, press **Ctrl+Z** right away.
 
 ## Example
 
@@ -59,7 +61,7 @@ Go to **Data > Advanced** (in Sort & Filter), tick **Unique records only** and c
 
 **Excel for the web:** go to **Data > Remove Duplicates**, untick the columns you don't want compared and click **OK**. **Ctrl+Z** brings the rows back.
 
-**Mac:** menus have not been checked for this note.
+**Mac:** **Data > Remove Duplicates** is there too. Other menus have not been checked for this note.
 
 ## Troubleshooting
 
