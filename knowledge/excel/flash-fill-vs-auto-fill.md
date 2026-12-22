@@ -76,7 +76,10 @@ Microsoft 365, Excel 2024 and Excel for the web have shorter versions (older Exc
 - To count 1, 2, 3, start with two numbers, or choose **Fill Series** under **Auto Fill Options**.
 - Settings are under **Excel > Preferences**, not File > Options.
 
-**Excel for the web:** shortcuts and menus have not been checked for this note.
+**Excel for the web:**
+
+- Press **Ctrl+E** to run Flash Fill.
+- Other shortcuts and menus have not been checked for this note.
 
 ## Troubleshooting
 
