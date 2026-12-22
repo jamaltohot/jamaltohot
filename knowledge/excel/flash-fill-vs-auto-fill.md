@@ -2,6 +2,8 @@
 
 **Auto Fill** continues a series or copies a formula. **Flash Fill** learns a text pattern from examples you type, then splits, combines or reformats your data.
 
+The steps and shortcuts are for Excel on Windows. Differences are under [Mac and Excel for the web](#mac-and-excel-for-the-web).
+
 ## Which one to use
 
 | You want to | Use |
@@ -57,10 +59,24 @@ Flash Fill can do each of these. The formulas give the same result, update when 
 
 The "Last name" and "Initials" formulas expect two words (first and last). "First name", "Last name" and "Initials" show #VALUE! if there is no space.
 
-Microsoft 365 and Excel 2024 have shorter versions (older Excel shows #NAME? for these):
+- **Extra spaces in names?** Use `TRIM(A2)` everywhere a name formula says `A2`.
+- **Phone numbers with dashes?** The phone formula above needs a plain number. Use `=TEXT(SUBSTITUTE(A2,"-",""),"(000) 000-0000")` instead.
+
+Microsoft 365, Excel 2024 and Excel for the web have shorter versions (older Excel shows #NAME? for these):
 
 - First name: `=TEXTBEFORE(A2," ")`
 - Last name, even with a middle name: `=TEXTAFTER(A2," ",-1)`
+
+## Mac and Excel for the web
+
+**Mac:**
+
+- Run Flash Fill from **Data > Flash Fill**.
+- **Cmd+D** (or Ctrl+D) fills down. **Cmd+R** (or Ctrl+R) fills right.
+- To count 1, 2, 3, start with two numbers, or choose **Fill Series** under **Auto Fill Options**.
+- Settings are under **Excel > Preferences**, not File > Options.
+
+**Excel for the web:** shortcuts and menus have not been checked for this note.
 
 ## Troubleshooting
 
@@ -70,4 +86,7 @@ Microsoft 365 and Excel 2024 have shorter versions (older Excel shows #NAME? for
 - **Flash Fill filled something wrong:** it guesses from your examples. Type an example of the odd case (a middle name, a missing value) and check the results.
 - **Results did not change after you edited the data:** Flash Fill writes fixed values. Run it again, or use a formula.
 
-Source: r/Excel247 post "Flash Fill Vs Auto Fill - Excel Tips and Tricks" (ExcelTips247), with added examples and corrections.
+## Sources
+
+- r/Excel247 post "Flash Fill Vs Auto Fill - Excel Tips and Tricks" (ExcelTips247), with added examples and corrections.
+- Microsoft pages used to check parts of this note (2026-12-22): [Using Flash Fill](https://support.microsoft.com/en-us/excel/using-flash-fill-in-excel), [Fill data automatically](https://support.microsoft.com/en-us/office/fill-data-automatically-in-worksheet-cells-74e31bdd-d993-45da-aa82-35a236c5b5db), [Enter a series](https://support.microsoft.com/en-us/excel/enter-a-series-of-numbers-dates-or-other-items), [TEXTAFTER](https://support.microsoft.com/en-us/excel/functions/textafter-function), [Keyboard shortcuts](https://support.microsoft.com/en-us/office/keyboard-shortcuts-in-excel-1798d9d5-842a-42b8-9c99-9b7213f0040f).

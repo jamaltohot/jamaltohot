@@ -6,6 +6,7 @@ Excel tips and how-tos that my AI agent uses to answer Excel questions.
 
 1. Copy the text in [instructions.md](instructions.md) into your agent's instructions.
 2. Give the agent the files in the `knowledge/` folder to read.
+3. Test it with the questions in [check-your-agent.md](check-your-agent.md). Don't give it that file, because it has the answers.
 
 ## Contents
 
