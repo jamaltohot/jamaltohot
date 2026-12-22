@@ -15,6 +15,7 @@ Excel tips and how-tos that my AI agent uses to answer Excel questions.
 - [XLOOKUP](knowledge/excel/xlookup.md): look up a value, with formulas for older Excel too.
 - [Pivot tables](knowledge/excel/pivot-tables.md): set up the data, make one, change the calculation and refresh.
 - [Removing duplicates](knowledge/excel/remove-duplicates.md): highlight, delete or list each value once.
+- [Counting cells](knowledge/excel/countif.md): COUNTIF and COUNTIFS for words, numbers, zeros and more than one condition.
 
 ## Adding a tip
 

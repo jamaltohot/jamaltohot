@@ -16,4 +16,7 @@ Ask each question in a new chat. If an answer misses what is on the right, check
 | My pivot table counts sales instead of adding them. | The column has text or blank cells. Fix them, refresh and set the field to Sum. |
 | How do I delete duplicate rows? | Copy the data first, then Data > Remove Duplicates. Excel keeps the first one. |
 | Can I get a list without duplicates and keep my original? | UNIQUE in Microsoft 365, Excel 2021 or later. Otherwise the Advanced filter with Unique records only. |
+| How do I count the cells that say a certain word? | COUNTIF with the word in quotes, such as =COUNTIF(A2:A100,"apples"). Capital letters don't matter. |
+| My count of zeros skips a cell that shows $0.00. Why? | The cell holds a tiny amount such as 0.004. COUNTIF uses the value, not what the cell shows. |
+| How do I count rows that match two conditions? | COUNTIFS. Both must be true, and the ranges must be the same size. |
 | How do I record a macro? | That the knowledge files don't cover it, so the answer comes from general Excel knowledge. |
