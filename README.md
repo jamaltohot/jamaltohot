@@ -11,6 +11,13 @@ Excel tips and how-tos that my AI agent uses to answer Excel questions.
 ## Contents
 
 ### Excel
+- [Which formula do I need?](knowledge/excel/formula-finder.md): start here. Also $ references and which Excel version has what.
+- [IF and other tests](knowledge/excel/if-and-logic.md): IF, IFS, AND, OR, IFERROR.
+- [Totals, averages and rounding](knowledge/excel/totals-and-averages.md): SUMIFS, AVERAGEIFS, largest, rank, ROUND.
+- [Text formulas](knowledge/excel/text-formulas.md): clean, split and join text.
+- [Dates and times](knowledge/excel/dates-and-times.md): days, weekdays and hours, including past midnight.
+- [Filter and sort](knowledge/excel/filter-and-sort.md): FILTER, SORT, UNIQUE and LET.
+- [Error messages](knowledge/excel/errors.md): what each one means and the fix.
 - [Flash Fill vs Auto Fill](knowledge/excel/flash-fill-vs-auto-fill.md): which to use, steps, shortcuts, example formulas and troubleshooting.
 - [XLOOKUP](knowledge/excel/xlookup.md): look up a value, with formulas for older Excel too.
 - [Pivot tables](knowledge/excel/pivot-tables.md): set up the data, make one, change the calculation and refresh.

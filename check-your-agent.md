@@ -19,4 +19,10 @@ Ask each question in a new chat. If an answer misses what is on the right, check
 | How do I count the cells that say a certain word? | COUNTIF with the word in quotes, such as =COUNTIF(A2:A100,"apples"). Capital letters don't matter. |
 | My count of zeros skips a cell that shows $0.00. Why? | The cell holds a tiny amount such as 0.004. COUNTIF uses the value, not what the cell shows. |
 | How do I count rows that match two conditions? | COUNTIFS. Both must be true, and the ranges must be the same size. |
+| How do I add up the sales for just one region? | SUMIF, such as =SUMIF(B2:B6,"East",C2:C6). SUMIFS for more than one condition. |
+| How do I show Pass or Fail from a score? | IF, such as =IF(B2>=60,"Pass","Fail"). |
+| How many hours is it from 10:00 PM to 6:30 AM, and what formula works? | 8.5 hours. =MOD(end-start,1)*24. |
+| How do I list only the rows for one team? | FILTER in Excel 2021 or Microsoft 365. In older Excel, Data > Filter. |
+| What does #DIV/0! mean? | The formula divides by zero or by an empty cell. |
+| Can I use these formulas with no internet? | Yes, in desktop Excel. Excel for the web needs a connection. |
 | How do I record a macro? | That the knowledge files don't cover it, so the answer comes from general Excel knowledge. |
