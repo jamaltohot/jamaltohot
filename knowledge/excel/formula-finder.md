@@ -14,6 +14,9 @@ Find the job in the table, then use the matching note.
 | Split or reformat text once, with no formula | Flash Fill | [Flash Fill vs Auto Fill](flash-fill-vs-auto-fill.md) |
 | Count days, or hours between times | DATEDIF, NETWORKDAYS, MOD | [Dates and times](dates-and-times.md) |
 | Make a list that filters or sorts itself | FILTER, SORT, UNIQUE | [Filter and sort](filter-and-sort.md) |
+| Test if a cell contains a word, count words, percent change, sums between dates | SEARCH, SUMIFS | [Everyday jobs](common-tasks.md) |
+| Look up by row and column, or by two conditions | INDEX with MATCH, XLOOKUP | [Everyday jobs](common-tasks.md) |
+| Highlight a whole row | Conditional formatting | [Everyday jobs](common-tasks.md) |
 | Delete repeated rows | Remove Duplicates | [Removing duplicates](remove-duplicates.md) |
 | Summarize a big table | Pivot table | [Pivot tables](pivot-tables.md) |
 | Fix something like #N/A | | [Error messages](errors.md) |

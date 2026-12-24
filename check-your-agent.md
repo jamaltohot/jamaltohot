@@ -25,4 +25,6 @@ Ask each question in a new chat. If an answer misses what is on the right, check
 | How do I list only the rows for one team? | FILTER in Excel 2021 or Microsoft 365. In older Excel, Data > Filter. |
 | What does #DIV/0! mean? | The formula divides by zero or by an empty cell. |
 | Can I use these formulas with no internet? | Yes, in desktop Excel. Excel for the web needs a connection. |
+| How do I add up sales between two dates? | SUMIFS with ">="&start and "<="&end on the date column. |
+| How do I color a whole row based on one cell? | Conditional formatting with a formula such as =$B2="East", with $ before the column. |
 | How do I record a macro? | That the knowledge files don't cover it, so the answer comes from general Excel knowledge. |

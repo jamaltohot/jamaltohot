@@ -12,6 +12,7 @@ Excel tips and how-tos that my AI agent uses to answer Excel questions.
 
 ### Excel
 - [Which formula do I need?](knowledge/excel/formula-finder.md): start here. Also $ references and which Excel version has what.
+- [Everyday jobs](knowledge/excel/common-tasks.md): contains a word, between dates, two-way lookups, highlight a row.
 - [IF and other tests](knowledge/excel/if-and-logic.md): IF, IFS, AND, OR, IFERROR.
 - [Totals, averages and rounding](knowledge/excel/totals-and-averages.md): SUMIFS, AVERAGEIFS, largest, rank, ROUND.
 - [Text formulas](knowledge/excel/text-formulas.md): clean, split and join text.
